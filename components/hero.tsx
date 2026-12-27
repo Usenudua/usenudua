@@ -58,8 +58,8 @@ export function Hero() {
           <div className="flex flex-col items-center gap-2 w-full sm:w-auto">
             <Button
               size="lg"
-              variant="outline"
-              className="w-full sm:w-auto bg-transparent border-white/20 hover:bg-white/10 disabled:opacity-50"
+              variant="default"
+              className="w-full sm:w-auto disabled:opacity-50"
               asChild
               disabled={!primaryUrl}
             >
@@ -80,8 +80,8 @@ export function Hero() {
             <BookPreview>
               <Button
                 size="lg"
-                variant="default"
-                className="w-full sm:w-auto"
+                variant="outline"
+                className="w-full sm:w-auto bg-transparent border-white/20 hover:bg-white/10"
                 asChild
               >
                 <a href="https://selar.com/8z871v2e28" target="_blank" rel="noopener noreferrer">
